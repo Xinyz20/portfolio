@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f7f8">
+  <title>张馨怡 Xinyi Zhang — 广告策划与品牌传播</title>
+  <meta name="description" content="张馨怡的 2026 作品集，收录品牌传播提案、视觉创作、原创摄影与广告案例分析。">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/18-2.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  </svg>
+  <header id="header">
+    <div class="wrap bar">
+      <a class="brand" href="#home"><img src="assets/mark.svg" alt="">Xinyi Zhang</a>
+      <nav aria-label="主要导航">
+        <a href="#home" aria-current="location">首页</a>
+        <a href="#works">精选作品</a>
+        <a href="#about">关于我</a>
+      </nav>
+      <a class="pdf" href="assets/portfolio.pdf" download="张馨怡_广告与品牌传播作品集.pdf">作品集 PDF <svg><use href="#download"/></svg></a>
+      <button id="menu" aria-label="展开导航" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <main>
+    <section id="home">
+      <div class="hero wrap">
+        <div class="intro">
+          <div class="kicker">Selected Works <span>2026</span></div>
+          <h1 aria-label="Portfolio">Por<span class="kern">t</span>folio<span class="period">.</span></h1>
+          <p><b>张馨怡</b><i></i>广告策划与品牌传播</p>
+          <a class="pill" href="#works">浏览作品<svg class="down"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="exhibit" role="region" aria-label="精选作品封面">
+          <div class="tilt">
+            <div class="record"><div class="wax"><div class="label"><img src="assets/mark.svg" alt=""><span>XY · 26</span></div></div></div>
+            <button class="sleeve" aria-label="查看流动的光">
+              <span class="art blue">
+                <img src="assets/18-2.webp" alt="">
+                <span class="lettering">Fleeting<br><em>Light</em></span>
+                <span class="edition">流动的光<span>Photography</span></span><img class="stamp" src="assets/mark.svg" alt="">
+              </span>
+            </button>
+          </div>
+        </div>
+        <div class="hero-foot">
+          <button id="audio" aria-pressed="false" aria-label="播放背景音乐">
+            <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span id="sound-label">声音关</span>
+          </button>
+          <div class="pager">
+            <div class="number" aria-live="polite"><span id="index">01</span><div class="line"></div>05</div>
+            <button aria-label="上一个封面" class="circle" id="prev"><svg class="back"><use href="#arrow"/></svg></button>
+            <button aria-label="下一个封面" class="circle" id="next"><svg><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="works">
+      <div class="wrap">
+        <div class="section-intro reveal">
+          <h2>精选作品<sup>07</sup></h2>
+          <div class="filters" role="group" aria-label="作品类别">
+            <button aria-pressed="true">全部</button><button aria-pressed="false">品牌策划</button><button aria-pressed="false">视觉创作</button><button aria-pressed="false">案例分析</button>
+          </div>
+        </div>
+        <div class="gallery"></div>
+      </div>
+    </section>
+    <section id="about">
+      <div class="wrap">
+        <div class="bio reveal">
+          <div class="about-photo"><img loading="lazy" src="assets/18-3.webp" alt="流动的光系列，树影与喷泉"></div>
+          <div class="bio-copy">
+            <div class="kicker">About me</div>
+            <h2>你好，我是张馨怡<span>.</span></h2>
+            <p>我做广告策划与品牌传播，也喜欢用相机记录日常。</p>
+            <p>晨光落在影青瓷碗上，咖啡馆在入夜后换了一副面孔。这些生活里的细节，常常是我构思品牌故事的起点。</p>
+            <a class="pill" href="assets/portfolio.pdf" target="_blank" rel="noopener">阅读完整作品集<svg class="out"><use href="#arrow"/></svg></a>
+          </div>
+        </div>
+        <footer><span>© 2026 Xinyi Zhang</span><a href="#home">回到顶部 <svg class="up"><use href="#arrow"/></svg></a></footer>
+      </div>
+    </section>
+  </main>
+  <dialog id="project" aria-labelledby="title">
+    <button class="close circle" aria-label="关闭项目" autofocus><svg><use href="#cross"/></svg></button>
+    <article></article>
+  </dialog>
+  <dialog id="zoom" aria-label="图片预览">
+    <button class="close circle" aria-label="关闭预览" autofocus><svg><use href="#cross"/></svg></button>
+    <img alt="">
+  </dialog>
+</body>
+</html>
